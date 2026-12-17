@@ -39,13 +39,10 @@ The long-term vision is to support multiple product categories.
 
 ## Development Status
 
-<text>
-🚧 Under active development.
-</text>
+Under active development.
 
 This project is being developed incrementally, starting with a functional MVP.
 
 ## Important Note
 
 Product information, prices, and reviews will be displayed only from permitted data sources. Data availability and update frequency may vary by source.
-
